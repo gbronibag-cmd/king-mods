@@ -1,0 +1,27 @@
+{
+  "Deagle": [
+    {
+      "name": "Deagle Custom",
+      "desc": "Новая заменка на дигл",
+      "url": "https://raw.githubusercontent.com/gbronibag-cmd/king-mods/main/deaglee.rar",
+      "image": "https://raw.githubusercontent.com/gbronibag-cmd/king-mods/main/deeagle.png",
+      "filename": "deaglee.rar"
+    }
+  ],
+  "M4": [],
+  "Rifle": [],
+  "Shotgun": [],
+  "Sniper": [],
+  "Custom-Gun": [],
+  "Skin's": [],
+  "Timecyc": [],
+  "Font": [],
+  "Fist": [],
+  "Radardist": [],
+  "Crosshair": [],
+  "Vegatation": [],
+  "Effect": [],
+  "lua": [],
+  "asi": [],
+  "cleo": []
+}
